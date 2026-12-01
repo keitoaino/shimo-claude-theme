@@ -73,7 +73,7 @@ export const register: Register = on => {
     }
 
     if (!result.isDrawn) {
-      $.ui.log(result.reason)
+      $.ui.log(result.reason, { to: "debug" })
     }
 
     return next(e)
