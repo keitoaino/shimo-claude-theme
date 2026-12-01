@@ -1,0 +1,5 @@
+{
+  "name": "shimo-claude-theme",
+  "owner": { "name": "Keito Aino" },
+  "plugins": [{ "name": "shimo-theme", "source": "./" }]
+}
